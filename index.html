@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Our Love ❤️</title>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#b3003b,#ff4d6d);
+  font-family:Arial;
+}
+
+.card{
+  background:#ff6f91;
+  padding:40px;
+  border-radius:30px;
+  text-align:center;
+  box-shadow:0 0 30px rgba(0,0,0,0.3);
+}
+
+h1{color:white;}
+
+input{
+  padding:12px;
+  border:none;
+  border-radius:15px;
+  width:220px;
+  margin-top:15px;
+  text-align:center;
+}
+
+button{
+  margin-top:15px;
+  padding:12px 30px;
+  border:none;
+  border-radius:20px;
+  background:#fff;
+  color:#b3003b;
+  font-size:16px;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>❤️ Our Love Story ❤️</h1>
+  <input type="password" id="password" placeholder="Enter Password">
+  <br>
+  <button onclick="unlock()">Unlock 💖</button>
+</div>
+
+<script>
+function unlock(){
+  if(document.getElementById("password").value === "4/4/2025"){
+    window.location.href="love.html";
+  }else{
+    alert("Wrong password 💔");
+  }
+}
+</script>
+
+</body>
+</html>
